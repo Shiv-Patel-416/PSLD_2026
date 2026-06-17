@@ -1,0 +1,10 @@
+Team Name: LensLearners
+Team Members:
+  1. Shiv Patel
+  2. Dev Joshi
+
+Institution / Affiliation: Indian Institute of Information Technology, Vadodara
+Contact Email: shivkpatel506@gmail.com
+
+Challenge: PSCDL 2026
+Organizer: Vehant Research Labs / Vehant Technologies

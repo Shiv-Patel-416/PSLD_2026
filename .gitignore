@@ -1,0 +1,30 @@
+# Large video files - do NOT push to GitHub
+test_videos/
+
+# Generated mask folders (large - use Google Drive instead)
+Video1/
+Video2/
+Video3/
+Video4/
+Video5/
+
+# Evaluation data
+eval_data/
+
+# ZIP files
+*.zip
+
+# Temporary/helper scripts not needed for submission
+check_zip.py
+download_dataset.py
+test_quick.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
